@@ -6,6 +6,10 @@
   font-family: "Poppins", sans-serif;
 }
 
+html {
+  scroll-padding-top: 80px;
+}
+
 /*Page Section, Video*/
 .seccc {
   position: relative;
@@ -29,7 +33,8 @@ section video {
 
 /*Header*/
 header {
-  position: absolute;
+  position: fixed;
+  background: #dc3545;
   top: 0;
   left: 0;
   width: 100%;
@@ -38,6 +43,7 @@ header {
   justify-content: space-between;
   align-items: center;
   z-index: 10;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.2);
 }
 
 header .logo {
@@ -139,6 +145,10 @@ header ul li a:hover {
 
 
 @media screen and (max-width:1080px){
+
+  html {
+    scroll-padding-top: 50px;
+  }
   
   .checkbtn{
     display: block;

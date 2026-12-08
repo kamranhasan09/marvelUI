@@ -1,9 +1,12 @@
+import { useState } from "react";
 import logo from "../img/logo-name.png";
 import video from "../img/video.mp4";
 import bar from "../img/bar.png";
 import "./header.css";
 
 const Header = () => {
+  const [menuOpen, setMenuOpen] = useState(false);
+
   return (
     <>
       <section className="seccc container-fluid " id="Home">
@@ -15,23 +18,28 @@ const Header = () => {
           </a>
           </div>
           
-          <input type="checkbox" id="check"/>
+          <input
+            type="checkbox"
+            id="check"
+            checked={menuOpen}
+            onChange={(event) => setMenuOpen(event.target.checked)}
+          />
     <label htmlFor="check" className="checkbtn">
     <img src={bar} alt="logo" />
     </label>
     
-          <ul className="navigation">
+          <ul className="navigation" onClick={() => setMenuOpen(false)}>
             <li>
               <a href="#Home">Home</a>
-            </li>
-            <li>
-              <a href="#Comics">Comics</a>
             </li>
             <li>
               <a href="#Movies">Movies</a>
             </li>
             <li>
               <a href="#tvshows">TV Shows</a>
+            </li>
+            <li>
+              <a href="#Comics">Comics</a>
             </li>
             <li>
               <a href="#Games">Games</a>

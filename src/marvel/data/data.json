@@ -1,167 +1,167 @@
 [
     {
         "id": "1",
-        "img": "https://m.media-amazon.com/images/M/MV5BMTczNTI2ODUwOF5BMl5BanBnXkFtZTcwMTU0NTIzMw@@._V1_FMjpg_UX1000_.jpg",
+        "img": "images/01 - Iron Man.jpg",
         "title": "Iron Man",
         "date": "2008/05/02",
         "ytlink": "https://www.youtube.com/embed/KAE5ymVLmZg"
     },
     {
-        "img": "https://m.media-amazon.com/images/M/MV5BMTUyNzk3MjA1OF5BMl5BanBnXkFtZTcwMTE1Njg2MQ@@._V1_.jpg",
+        "img": "images/02 - The Incredible Hulk.jpg",
         "title": "The Incredible Hulk",
         "date": "2008/06/13",
         "id": "2",
         "ytlink": "https://www.youtube.com/embed/xbqNb2PFKKA"
     },
     {
-        "img": "https://m.media-amazon.com/images/M/MV5BMTM0MDgwNjMyMl5BMl5BanBnXkFtZTcwNTg3NzAzMw@@._V1_.jpg",
+        "img": "images/03 - Iron Man 2.jpg",
         "title": "Iron Man 2",
         "id": "3",
         "date": "2010/05/07",
         "ytlink": "https://www.youtube.com/embed/BoohRoVA9WQ"
     },
     {
-        "img": "https://m.media-amazon.com/images/I/81J92wTovHL._AC_SY741_.jpg",
+        "img": "images/04 - Thor.jpg",
         "title": "Thor",
         "id": "4",
         "date": "2011/05/06",
         "ytlink": "https://www.youtube.com/embed/JOddp-nlNvQ"
     },
     {
-        "img": "https://cdn.shopify.com/s/files/1/0057/3728/3618/products/e5b711eb334a692f7be29efaf18eafdb_efa9d9c1-09e6-49a6-aff4-0d2d2d9571a5_480x.progressive.jpg?v:1573584624",
+        "img": "images/05 - Captain America The First Avenger.jpg",
         "title": "Captain America: The First Avenger",
         "id": "5",
         "date": "2011/07/22",
         "ytlink": "https://www.youtube.com/embed/JerVrbLldXw"
     },
     {
-        "img": "https://m.media-amazon.com/images/I/719SFBdxRtL._AC_SL1000_.jpg",
+        "img": "images/06 - The Avengers.jpg",
         "title": "The Avengers",
         "id": "6",
         "date": "2012/05/04",
         "ytlink": "https://www.youtube.com/embed/eOrNdBpGMv8"
     },
     {
-        "img": "https://collider.com/wp-content/uploads/iron-man-3-international-poster1.jpg",
+        "img": "images/07 - Iron Man 3.jpg",
         "id": "7",
         "title": "Iron Man 3",
         "date": "2013/05/03",
         "ytlink": "https://www.youtube.com/embed/zoWMW2O2rzc"
     },
     {
-        "img": "https://m.media-amazon.com/images/M/MV5BMTQyNzAwOTUxOF5BMl5BanBnXkFtZTcwMTE0OTc5OQ@@._V1_FMjpg_UX1000_.jpg",
+        "img": "images/08 - Thor The Dark World.jpg",
         "title": "Thor: The Dark World",
         "id": "8",
         "date": "2013/11/08",
         "ytlink": "https://www.youtube.com/embed/npvJ9FTgZbM"
     },
     {
-        "img": "http://cdn.shopify.com/s/files/1/0037/8008/3782/products/Captain_America_-_The_Winters_Soldier_-_Int_Advance_One_Sheet-2-725754_1200x1200.jpg?v:1611687839",
+        "img": "images/09 - Captain America The Winter Soldier.jpg",
         "title": "Captain America: The Winter Soldier",
         "id": "9",
         "date": "2014/04/04",
         "ytlink": "https://www.youtube.com/embed/7SlILk2WMTI"
     },
     {
-        "img": "https://m.media-amazon.com/images/I/71lbFfxfMtL._AC_SY741_.jpg",
+        "img": "images/10 - Guardians of the Galaxy.jpg",
         "title": "Guardians of the Galaxy",
         "id": "10",
         "date": "2014/08/01",
         "ytlink": "https://www.youtube.com/embed/d96cjJhvlMA"
     },
     {
-        "img": "https://m.media-amazon.com/images/M/MV5BMTM4OGJmNWMtOTM4Ni00NTE3LTg3MDItZmQxYjc4N2JhNmUxXkEyXkFqcGdeQXVyNTgzMDMzMTg@._V1_.jpg",
+        "img": "images/11 - Avengers Age of Ultron.jpg",
         "title": "Avengers: Age of Ultron",
         "id": "11",
         "date": "2015/05/01",
         "ytlink": "https://www.youtube.com/embed/tmeOjFno6Do"
     },
     {
-        "img": "https://m.media-amazon.com/images/M/MV5BMjM2NTQ5Mzc2M15BMl5BanBnXkFtZTgwNTcxMDI2NTE@._V1_FMjpg_UX1000_.jpg",
+        "img": "images/12 - Ant-Man.jpg",
         "title": "Ant-Man",
         "id": "12",
         "date": "2015/07/17",
         "ytlink": "https://www.youtube.com/embed/pWdKf3MneyI"
     },
     {
-        "img": "https://i.pinimg.com/originals/46/05/c3/4605c3ad7ac5e92998ea80f57209ba4f.jpg",
+        "img": "images/13 - Captain America Civil War.jpg",
         "title": "Captain America: Civil War",
         "id": "13",
         "date": "2016/05/06",
         "ytlink": "https://www.youtube.com/embed/dKrVegVI0Us"
     },
     {
-        "img": "https://m.media-amazon.com/images/M/MV5BNjgwNzAzNjk1Nl5BMl5BanBnXkFtZTgwMzQ2NjI1OTE@._V1_.jpg",
+        "img": "images/14 - Doctor Strange.jpg",
         "title": "Doctor Strange",
         "id": "14",
         "date": "2016/11/04",
         "ytlink": "https://www.youtube.com/embed/HSzx-zryEgM"
     },
     {
-        "img": "https://m.media-amazon.com/images/M/MV5BNjM0NTc0NzItM2FlYS00YzEwLWE0YmUtNTA2ZWIzODc2OTgxXkEyXkFqcGdeQXVyNTgwNzIyNzg@._V1_.jpg",
+        "img": "images/15 - Guardians of the Galaxy Vol. 2.jpg",
         "title": "Guardians of the Galaxy Vol. 2",
         "id": "15",
         "date": "2017/05/05",
         "ytlink": "https://www.youtube.com/embed/wUn05hdkhjM"
     },
     {
-        "img": "https://m.media-amazon.com/images/M/MV5BODY2MTAzOTQ4M15BMl5BanBnXkFtZTgwNzg5MTE0MjI@._V1_FMjpg_UX1000_.jpg",
+        "img": "images/16 - Spider-Man Homecoming.jpg",
         "title": "Spider-Man: Homecoming",
         "id": "16",
         "date": "2017/07/07",
         "ytlink": "https://www.youtube.com/embed/39udgGPyYMg"
     },
     {
-        "img": "https://m.media-amazon.com/images/M/MV5BMjMyNDkzMzI1OF5BMl5BanBnXkFtZTgwODcxODg5MjI@._V1_.jpg",
+        "img": "images/17 - Thor Ragnarok.jpg",
         "title": "Thor: Ragnarok",
         "id": "17",
         "date": "2017/11/03",
         "ytlink": "https://www.youtube.com/embed/ue80QwXMRHg"
     },
     {
-        "img": "https://m.media-amazon.com/images/M/MV5BMTg1MTY2MjYzNV5BMl5BanBnXkFtZTgwMTc4NTMwNDI@._V1_.jpg",
+        "img": "images/18 - Black Panther.jpg",
         "title": "Black Panther",
         "id": "18",
         "date": "2018/02/16",
         "ytlink": "https://www.youtube.com/embed/xjDjIWPwcPU"
     },
     {
-        "img": "https://m.media-amazon.com/images/M/MV5BMjMxNjY2MDU1OV5BMl5BanBnXkFtZTgwNzY1MTUwNTM@._V1_.jpg",
+        "img": "images/19 - The Avengers Infinity War.jpg",
         "title": "The Avengers: Infinity War",
         "date": "2018/04/27",
         "id": "19",
         "ytlink": "https://www.youtube.com/embed/6ZfuNTqbHE8"
     },
     {
-        "img": "https://m.media-amazon.com/images/M/MV5BYjcyYTk0N2YtMzc4ZC00Y2E0LWFkNDgtNjE1MzZmMGE1YjY1XkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_.jpg",
+        "img": "images/20 - Ant-Man And The Wasp.jpg",
         "title": "Ant-Man And The Wasp",
         "date": "2018/07/06",
         "id": "20",
         "ytlink": "https://www.youtube.com/embed/8_rTIAOohas"
     },
     {
-        "img": "https://cdn.europosters.eu/image/750/posters/captain-marvel-epic-i71851.jpg",
+        "img": "images/21 - Captain Marvel.jpg",
         "title": "Captain Marvel",
         "id": "21",
         "date": "2019/03/08",
         "ytlink": "https://www.youtube.com/embed/0LHxvxdRnYc"
     },
     {
-        "img": "https://hips.hearstapps.com/hmg-prod.s3.amazonaws.com/images/d1pklzbuyaab0la-1552597012.jpg",
+        "img": "images/22 - The Avengers Endgame.jpg",
         "title": "The Avengers: Endgame",
         "id": "22",
         "date": "2019/04/26",
         "ytlink": "https://www.youtube.com/embed/TcMBFSGVi1c"
     },
     {
-        "img": "https://m.media-amazon.com/images/M/MV5BMzNhNTE0NWQtN2E1Ny00NjcwLTg1YTctMGY1NmMwODJmY2NmXkEyXkFqcGc@._V1_.jpg",
+        "img": "images/23 - Spider-Man Far From Home.jpg",
         "title": "Spider-Man Far From Home",
         "date": "2019/07/05",
         "id": "23",
         "ytlink": "https://www.youtube.com/embed/VUFmhKpZKlE"
     },
     {
-        "img": "https://m.media-amazon.com/images/M/MV5BNjRmNDI5MjMtMmFhZi00YzcwLWI4ZGItMGI2MjI0N2Q3YmIwXkEyXkFqcGdeQXVyMTkxNjUyNQ@@._V1_FMjpg_UX1000_.jpg",
+        "img": "images/24 - Black Widow.jpg",
         "title": "Black Widow",
         "id": "24",
         "date": "2021/07/09",
@@ -169,113 +169,114 @@
     },
     {
         "id": "25",
-        "img": "https://m.media-amazon.com/images/M/MV5BZmY5MDcyNzAtYzg3MC00MGNlLTg3OGItNmRjYThkZGVlNzAyXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
-    "date": "2021-09-03",
-    "title": "Shang-Chi and the Legend of the Ten Rings",
-    "ytlink": "https://www.youtube.com/embed/8YjFbMbfXaQ?si=HP8lCQ1x0beWY81d"
-  },
-  {
-    "id":"26",
-    "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGe5egxrIHZ1uNvJYvaHUT67z-xBJdBE_U-IWrxFsxXA&s=10",
-    "date": "2021-11-05",
-    "title": "Eternals",
-    "ytlink": "https://www.youtube.com/embed/x_me3xsvDgk?si=N929SUv2M9Yd9uwh"
-  },
-  {
-    "id": "27",
-    "img":"https://m.media-amazon.com/images/M/MV5BMmFiZGZjMmEtMTA0Ni00MzA2LTljMTYtZGI2MGJmZWYzZTQ2XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
-    "date": "2021-12-17",
-    "title": "Spider-Man: No Way Home",
-    "ytlink": "https://www.youtube.com/embed/ZYzbalQ6Lg8?si=QeDW6tBfSNKIreXm"
-  },
-  {
-    "id": "28",
-    "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoEpdxs2poFnYBfM89o6GXoey5o93J0tL9hCKkFy9d9w&s=10",
-    "date": "2022-05-06",
-    "title": "Doctor Strange in the Multiverse of Madness",
-    "ytlink": "https://www.youtube.com/embed/aWzlQ2N6qqg?si=O_YON33HKI2MKGwn"
-  },
-  {
-    "id": "29",
-    "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU4Z-Cj4Fyb0Z_1lfwJeyMDnzDaUrHE3bkjBb7cokfYw&s=10",
-    "date": "2022-07-08",
-    "title": "Thor: Love and Thunder",
-    "ytlink": "https://www.youtube.com/embed/Go8nTmfrQd8?si=IB5zEr-pNbmmU9Rk"
-  },
-  {
-    "id": "30",
-    "img":"https://m.media-amazon.com/images/M/MV5BYWY5NDY1ZjItZDQxMy00MTAzLTgyOGQtNTQxYjFiMzZjMjUyXkEyXkFqcGc@._V1_.jpg",
-    "date": "2022-11-11",
-    "title": "Black Panther: Wakanda Forever",
-    "ytlink": "https://www.youtube.com/embed/RlOB3UALvrQ?si=K1X5t7gg_25epEhp"
-  },
-  {
-    "id": "31",
-    "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjoxTPV4fRhWjuNLXrmKqL57N05b0yimqpinpAOl5HwQ&s=10",
-    "date": "2023-02-17",
-    "title": "Ant-Man and the Wasp: Quantumania",
-    "ytlink": "https://www.youtube.com/embed/ZlNFpri-Y40?si=Uia8r0BCNMJMohGP"
-  },
-  {
-    "id": "32",
-    "img":"https://m.media-amazon.com/images/M/MV5BMzI1Y2M5YjMtZWVkZS00MDE1LWE2MmMtY2ZiYmFlYzE4ZjBkXkEyXkFqcGc@._V1_.jpg",
-    "date": "2023-05-05",
-    "title": "Guardians of the Galaxy Vol. 3",
-    "ytlink": "https://www.youtube.com/embed/u3V5KDHRQvk?si=RV-z5Xo9T45Y8vjZ"
-  },
-  {
-    "id": "33",
-    "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaJts_uvQt_EBJ7nFONcAqJn59SnbirBA9qui0h8K40Q&s=10",
-    "date": "2023-11-10",
-    "title": "The Marvels",
-    "ytlink": "https://www.youtube.com/embed/wS_qbDztgVY?si=kHiGp3TnfIIP3Mez"
-  },
-  {
-    "id": "34",
-    "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf8eeWwdW9ZxYGv0LSHofsR4npytj-7NpC-L8qRDHLrA&s=10",
-    "date": "2024-07-26",
-    "title": "Deadpool & Wolverine",
-    "ytlink": "https://www.youtube.com/embed/73_1biulkYk?si=tyD-q94Yo-NnfPrR"
-  },
-  {
-    "id": "35",
-    "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4BqgN-qETrS37lJU4NBV0zAhMoNbntrWXD2_pyU9kcg&s=10",
-    "date": "2025-02-14",
-    "title": "Captain America: Brave New World",
-    "ytlink": "https://www.youtube.com/embed/1pHDWnXmK7Y?si=ulypEO5oG91KxzSo"
-  },
-  {
-    "id": "36",
-    "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSATGq9cV5qJcfAOTROK2Vzcoclqz1c9s3XZhxYQH_WDg&s=10",
-    "date": "2025-05-02",
-    "title": "Thunderbolts*",
-    "ytlink": "https://www.youtube.com/embed/hUUszE29jS0?si=KMJwTgtUsD7KbiV4"
-  },
-  {
-    "id": "37",
-    "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSx6RDAGl5M4dH_fnS7mYxJC_0rdNFNsoY1c6wVVB6csA&s=10",
-    "date": "2025-07-25",
-    "title": "The Fantastic Four: First Steps",
-    "ytlink": "https://www.youtube.com/embed/pAsmrKyMqaA?si=KCddc-1lt1aTieiI"
-  },{
-    "id": "38",
-    "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTix1JTOha0Q8jsn-Lgzm3ypzfTYkdEAdJ2ZP-YKemZBQ&s=10",
-    "date": "2026-07-31",
-    "title": "Spider-Man Brand New Day",
-    "ytlink": "https://www.youtube.com/embed/62bIsvRcPv0?si=kfMvzU6L8WWLsHwV"
-  },
-  {
-    "id": "39",
-    "img":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXZmFF6EdaqkmUa1I5RBF58S24ggISVlPfe5MHIKeqqQ&s=10",
-    "date": "2026-12-18",
-    "title": "Avengers: Doomsday",
-    "ytlink": "https://www.youtube.com/embed/irVNGjRFZGk?si=lLmuIsAGJx_ltngR"
-  },
-  {
-    "id":"40",
-    "img":"https://m.media-amazon.com/images/M/MV5BYTQyZTQ5MWQtN2M4NC00YWQwLTg3ZTctM2JiZDE4NDBkZDJkXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
-    "date": "2027-12-17",
-    "title": "Avengers: Secret Wars",
-    "ytlink": ""
-  }
+        "img": "images/25 - Shang-Chi and the Legend of the Ten Rings.jpg",
+        "date": "2021-09-03",
+        "title": "Shang-Chi and the Legend of the Ten Rings",
+        "ytlink": "https://www.youtube.com/embed/8YjFbMbfXaQ?si=HP8lCQ1x0beWY81d"
+    },
+    {
+        "id": "26",
+        "img": "images/26 - Eternals.jpg",
+        "date": "2021-11-05",
+        "title": "Eternals",
+        "ytlink": "https://www.youtube.com/embed/x_me3xsvDgk?si=N929SUv2M9Yd9uwh"
+    },
+    {
+        "id": "27",
+        "img": "images/27 - Spider-Man No Way Home.jpg",
+        "date": "2021-12-17",
+        "title": "Spider-Man: No Way Home",
+        "ytlink": "https://www.youtube.com/embed/ZYzbalQ6Lg8?si=QeDW6tBfSNKIreXm"
+    },
+    {
+        "id": "28",
+        "img": "images/28 - Doctor Strange in the Multiverse of Madness.jpg",
+        "date": "2022-05-06",
+        "title": "Doctor Strange in the Multiverse of Madness",
+        "ytlink": "https://www.youtube.com/embed/aWzlQ2N6qqg?si=O_YON33HKI2MKGwn"
+    },
+    {
+        "id": "29",
+        "img": "images/29 - Thor Love and Thunder.jpg",
+        "date": "2022-07-08",
+        "title": "Thor: Love and Thunder",
+        "ytlink": "https://www.youtube.com/embed/Go8nTmfrQd8?si=IB5zEr-pNbmmU9Rk"
+    },
+    {
+        "id": "30",
+        "img": "images/30 - Black Panther Wakanda Forever.jpg",
+        "date": "2022-11-11",
+        "title": "Black Panther: Wakanda Forever",
+        "ytlink": "https://www.youtube.com/embed/RlOB3UALvrQ?si=K1X5t7gg_25epEhp"
+    },
+    {
+        "id": "31",
+        "img": "images/31 - Ant-Man and the Wasp Quantumania.jpg",
+        "date": "2023-02-17",
+        "title": "Ant-Man and the Wasp: Quantumania",
+        "ytlink": "https://www.youtube.com/embed/ZlNFpri-Y40?si=Uia8r0BCNMJMohGP"
+    },
+    {
+        "id": "32",
+        "img": "images/32 - Guardians of the Galaxy Vol. 3.jpg",
+        "date": "2023-05-05",
+        "title": "Guardians of the Galaxy Vol. 3",
+        "ytlink": "https://www.youtube.com/embed/u3V5KDHRQvk?si=RV-z5Xo9T45Y8vjZ"
+    },
+    {
+        "id": "33",
+        "img": "images/33 - The Marvels.jpg",
+        "date": "2023-11-10",
+        "title": "The Marvels",
+        "ytlink": "https://www.youtube.com/embed/wS_qbDztgVY?si=kHiGp3TnfIIP3Mez"
+    },
+    {
+        "id": "34",
+        "img": "images/34 - Deadpool & Wolverine.jpg",
+        "date": "2024-07-26",
+        "title": "Deadpool & Wolverine",
+        "ytlink": "https://www.youtube.com/embed/73_1biulkYk?si=tyD-q94Yo-NnfPrR"
+    },
+    {
+        "id": "35",
+        "img": "images/35 - Captain America Brave New World.jpg",
+        "date": "2025-02-14",
+        "title": "Captain America: Brave New World",
+        "ytlink": "https://www.youtube.com/embed/1pHDWnXmK7Y?si=ulypEO5oG91KxzSo"
+    },
+    {
+        "id": "36",
+        "img": "images/36 - Thunderbolts.jpg",
+        "date": "2025-05-02",
+        "title": "Thunderbolts*",
+        "ytlink": "https://www.youtube.com/embed/hUUszE29jS0?si=KMJwTgtUsD7KbiV4"
+    },
+    {
+        "id": "37",
+        "img": "images/37 - The Fantastic Four First Steps.jpg",
+        "date": "2025-07-25",
+        "title": "The Fantastic Four: First Steps",
+        "ytlink": "https://www.youtube.com/embed/pAsmrKyMqaA?si=KCddc-1lt1aTieiI"
+    },
+    {
+        "id": "38",
+        "img": "images/38 - Spider-Man Brand New Day.jpg",
+        "date": "2026-07-31",
+        "title": "Spider-Man Brand New Day",
+        "ytlink": "https://www.youtube.com/embed/62bIsvRcPv0?si=kfMvzU6L8WWLsHwV"
+    },
+    {
+        "id": "39",
+        "img": "images/39 - Avengers Doomsday.jpg",
+        "date": "2026-12-18",
+        "title": "Avengers: Doomsday",
+        "ytlink": "https://www.youtube.com/embed/irVNGjRFZGk?si=lLmuIsAGJx_ltngR"
+    },
+    {
+        "id": "40",
+        "img": "images/40 - Avengers Secret Wars.jpg",
+        "date": "2027-12-17",
+        "title": "Avengers: Secret Wars",
+        "ytlink": ""
+    }
 ]

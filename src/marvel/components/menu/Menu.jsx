@@ -11,9 +11,9 @@ const Menu = () => {
   return (
         <header>
           <div className="logo">
-          <a href="/">
+          <NavLink to="/" end>
             <img src={logo} className="logo"  alt="logo" />
-          </a>
+          </NavLink>
           </div>
           
           <input

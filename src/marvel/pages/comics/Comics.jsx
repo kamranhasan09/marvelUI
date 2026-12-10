@@ -1,10 +1,12 @@
-import "../footer/Footer.css";
-import comic1 from "../img/comic1.jpg";
+
+import comic1 from "../../img/comic1.jpg";
+import Card from "./Card";
+import "./comics.css";
 
 export default function Comics() {
   return (
     <>
-      <div className="text-center  text-dark" id="Comics">
+      <div className="text-center  text-light p-3" id="Comics" style={{ background: "#2d212191" }}>
         <h1>Purchase Our Comics</h1>
       </div>
       <div className="container-fluid">
@@ -26,6 +28,7 @@ export default function Comics() {
           </div>
         </div>
       </div>
+      <Card></Card>
     </>
   );
 }

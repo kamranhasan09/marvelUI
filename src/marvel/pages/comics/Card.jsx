@@ -1,18 +1,18 @@
 import Tilt from "react-parallax-tilt";
-import c1 from "../img/c1.jpg";
-import c2 from "../img/c2.jpg";
-import c3 from "../img/c3.jpg";
-import c4 from "../img/c4.jpg";
-import c5 from "../img/c5.jpg";
-import c6 from "../img/c6.jpg";
+import c1 from "../../img/c1.jpg";
+import c2 from "../../img/c2.jpg";
+import c3 from "../../img/c3.jpg";
+import c4 from "../../img/c4.jpg";
+import c5 from "../../img/c5.jpg";
+import c6 from "../../img/c6.jpg";
 
 export default function Card() {
   return (
     <div>
-      <section className="cardss">
-        <div className="container">
-          <div className="row p-2" >
-            <div className="col-md-2">
+      <section>
+        <div className="container-fluid p-3 text-center">
+          <div className="row p-2">
+            <div className="col-md-2  p-2 ">
               <Tilt>
                 <img
                   src={c1}
@@ -25,7 +25,8 @@ export default function Card() {
                 </p>
               </Tilt>
             </div>
-            <div className="col-md-2 ">
+
+            <div className="col-md-2  p-2 ">
               <Tilt>
                 <img
                   src={c2}
@@ -38,7 +39,7 @@ export default function Card() {
                 </p>
               </Tilt>
             </div>
-            <div className="col-md-2 ">
+            <div className="col-md-2  p-2 ">
               <Tilt>
                 <img
                   src={c3}
@@ -51,10 +52,10 @@ export default function Card() {
                 </p>
               </Tilt>
             </div>
-            <div className="col-md-2 ">
+            <div className="col-md-2  p-2 ">
               <Tilt>
                 <img
-                  src={c4}                  
+                  src={c4}
                   alt="img"
                   className="p-2"
                   style={{ height: "20rem", width: "12rem" }}
@@ -64,7 +65,7 @@ export default function Card() {
                 </p>
               </Tilt>
             </div>
-            <div className="col-md-2 ">
+            <div className="col-md-2 p-2 ">
               <Tilt>
                 <img
                   src={c5}
@@ -77,7 +78,7 @@ export default function Card() {
                 </p>
               </Tilt>
             </div>
-            <div className="col-md-2">
+            <div className="col-md-2  p-2 ">
               <Tilt>
                 <img
                   src={c6}
@@ -93,6 +94,7 @@ export default function Card() {
           </div>
         </div>
       </section>
+      <hr/>
     </div>
   );
 }

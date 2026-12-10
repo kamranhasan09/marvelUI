@@ -5,7 +5,7 @@ const Series = (prop) => {
     <>
       <div className="container text-light" id="tvshows">
         <div className="row">
-          <div className="col-sm-6">
+          <div className="col-lg-6 col-md-6 col-12">
             <div className="">
               <div className="p-5">
                 <Tilt>
@@ -14,16 +14,15 @@ const Series = (prop) => {
               </div>
             </div>
           </div>
-          <div className="col-sm-6">
+          <div className="col-lg-6 col-md-6 col-12 ">
             <div>
               <div className="p-5">
                 <h1 className=" text-center ">{prop.name}</h1>
                 <h4 className=" text-center">
-                  Now stream all Episode of {prop.name} available on Disney+
-                  hotstar
+                  {prop.release_date}
                 </h4>
                 <hr />
-                <p className="">{prop.text}</p>
+                <p className="">{prop.description}</p>
               </div>
             </div>
           </div>

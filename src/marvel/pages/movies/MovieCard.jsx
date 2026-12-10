@@ -1,6 +1,6 @@
 import { useState, useRef, useEffect } from "react";
 
-const Card = (prop) => {
+const MovieCard = (prop) => {
   const [iframeSrc, setIframeSrc] = useState("");
   const iframeRef = useRef(null);
   const modalId = `modal-${prop.id}`;
@@ -93,4 +93,4 @@ const Card = (prop) => {
   );
 };
 
-export default Card;
+export default MovieCard;

@@ -1,18 +1,32 @@
-import Header from "./marvel/header/header.jsx";
-import Body from "./marvel/Body/Body.jsx";
-import Footer from "./marvel/footer/Footer.jsx";
-import Card from "./marvel/footer/Card.jsx";
-import Comics from "./marvel/footer/Comics.jsx";
+import {
+  BrowserRouter,
+  Routes,
+  Route
+} from "react-router-dom";
+
+import MainLayout from "./marvel/components/mainLayout";
+import Home from "./marvel/pages/home/Home";
+import Movies from "./marvel/pages/movies/Movies";
+import TVshows from "./marvel/pages/TVshow/TVshows";
+import Comics from "./marvel/pages/comics/Comics";
+
 
 function App() {
   return (
-  <>
-    <Header/>
-    <Body/>
-    <Comics/>
-    <Card/>
-    <Footer/>
-  </>
+    <BrowserRouter>
+      <Routes>
+
+        <Route element={<MainLayout />}>
+          <Route path="/" element={<Home />} />
+          <Route path="/movies" element={<Movies />} />
+          <Route path="/tvshows" element={<TVshows />} />
+          <Route path="/comics" element={<Comics />} />
+          {/* <Route path="/contact" element={<Contact />} /> */}
+
+        </Route>
+
+      </Routes>
+    </BrowserRouter>
   )
 }
 

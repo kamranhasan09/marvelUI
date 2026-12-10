@@ -1,3 +1,4 @@
+
 body {
   background-color: white;
   color: #fff;
@@ -8,39 +9,9 @@ body {
 }
 /*  Card Section */
 
-.cardss {
-  color: black;
-}
 
-/* Comic Scetion Start Here */
 
-.left-comic1 {
-  padding: 2px;
-  text-align: center;
-}
-.left-comic2 {
-  padding: 2px;
-  text-align: center;
-}
-.left-comic3 {
-  padding: 2px;
-  text-align: center;
-}
-.comic-color {
-  background-color: black;
-}
-section button {
-  text-align: center;
-  justify-content: center;
-  color: white;
-}
-.butt {
-  text-align: center;
-  justify-content: center;
-  color: white;
-}
 
-/* End */
 
 /* Footer Start Here */
 .mar {

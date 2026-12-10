@@ -36,7 +36,13 @@ const MovieCard = (prop) => {
         className="card container text-dark p-2 shadow mb-5 rounded"
         style={{ width: "18rem", height: "40rem" }}>
         <div className="d-flex flex-column h-100">
-          <img src={prop.img} className="card-img-top" alt="..." />
+          <img
+            src={prop.img}
+            className="card-img-top"
+            alt={prop.title}
+            loading="lazy"
+            decoding="async"
+          />
           <div className="card-body mb-2 flex-grow-1">
             <h5 className="card-title">{prop.title}</h5>
             <strong className="card-text">Release Date</strong>

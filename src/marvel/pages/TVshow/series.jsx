@@ -9,7 +9,13 @@ const Series = (prop) => {
             <div className="">
               <div className="p-5">
                 <Tilt>
-                  <img src={prop.img} className="img-fluid" alt={prop.name} />
+                  <img
+                    src={prop.img}
+                    className="img-fluid"
+                    alt={prop.name}
+                    loading="lazy"
+                    decoding="async"
+                  />
                 </Tilt>
               </div>
             </div>

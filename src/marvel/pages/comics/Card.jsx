@@ -18,6 +18,8 @@ export default function Card() {
                   src={c1}
                   alt="img"
                   className="img-fluid"
+                  loading="lazy"
+                  decoding="async"
                   style={{ height: "20rem", width: "12rem" }}
                 />
                 <p>
@@ -32,6 +34,8 @@ export default function Card() {
                   src={c2}
                   alt="img"
                   className="p-2"
+                  loading="lazy"
+                  decoding="async"
                   style={{ height: "20rem", width: "12rem" }}
                 />
                 <p>
@@ -45,6 +49,8 @@ export default function Card() {
                   src={c3}
                   alt="img"
                   className="p-2"
+                  loading="lazy"
+                  decoding="async"
                   style={{ height: "20rem", width: "12rem" }}
                 />
                 <p>
@@ -58,6 +64,8 @@ export default function Card() {
                   src={c4}
                   alt="img"
                   className="p-2"
+                  loading="lazy"
+                  decoding="async"
                   style={{ height: "20rem", width: "12rem" }}
                 />
                 <p>
@@ -71,6 +79,8 @@ export default function Card() {
                   src={c5}
                   alt="img"
                   className="p-2"
+                  loading="lazy"
+                  decoding="async"
                   style={{ height: "20rem", width: "12rem" }}
                 />
                 <p>
@@ -84,6 +94,8 @@ export default function Card() {
                   src={c6}
                   alt="img"
                   className="p-2"
+                  loading="lazy"
+                  decoding="async"
                   style={{ height: "20rem", width: "12rem" }}
                 />
                 <p>

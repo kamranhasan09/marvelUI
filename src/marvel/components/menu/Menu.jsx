@@ -44,7 +44,7 @@ const Menu = () => {
         <NavLink to="/comics">Comics</NavLink>
             </li>
             <li>
-        <NavLink to="/">Games</NavLink>
+        <NavLink to="/games">Games</NavLink>
             </li>
           </ul>
         </header>

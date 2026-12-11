@@ -1,5 +1,6 @@
 import MovieCard from "./MovieCard";
 import data from "../../data/movies.json";
+import "./movie.css";
 
 const Movies = () => {
   return (

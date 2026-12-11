@@ -1,4 +1,5 @@
 import { useState, useRef, useEffect } from "react";
+import { createPortal } from "react-dom";
 
 const MovieCard = (prop) => {
   const [iframeSrc, setIframeSrc] = useState("");
@@ -33,12 +34,13 @@ const MovieCard = (prop) => {
   return (
     <>
       <div
-        className="card container text-dark p-2 shadow mb-5 rounded"
+        className="card container text-dark p-2 shadow mb-5 rounded" id="movieCard"
         style={{ width: "18rem", height: "40rem" }}>
         <div className="d-flex flex-column h-100">
           <img
             src={prop.img}
             className="card-img-top"
+            style={{ width: "100%", height: "400px" }}
             alt={prop.title}
             loading="lazy"
             decoding="async"
@@ -57,44 +59,46 @@ const MovieCard = (prop) => {
           >
             Watch Trailer Now
           </button>
-
-          <div
-            className="modal fade"
-            id={modalId}
-            tabIndex="-1"
-            aria-labelledby={labelId}
-            aria-hidden="true"
-          >
-            <div className="modal-dialog modal-dialog-centered modal-fullscreen-sm-down modal-fullscreen">
-              <div className="modal-content">
-                <div className="modal-header">
-                  <h5 className="modal-title text-dark" id={"example"+prop.id}>
-                    {prop.title}
-                  </h5>
-                  <button
-                    type="button"
-                    className="btn-close"
-                    data-bs-dismiss="modal"
-                    aria-label="Close"
-                  ></button>
-                </div>
-                <div className="modal-body">
-                  <iframe
-                    ref={iframeRef}
-                    width="100%"
-                    height="98%"
-                    src={iframeSrc || null}
-                    title="YouTube video player"
-                    frameBorder="0"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                    allowFullScreen
-                  ></iframe>
-                </div>
+        </div>
+      </div>
+      {createPortal(
+        <div
+          className="modal fade"
+          id={modalId}
+          tabIndex="-1"
+          aria-labelledby={labelId}
+          aria-hidden="true"
+        >
+          <div className="modal-dialog modal-dialog-centered modal-fullscreen-sm-down modal-fullscreen">
+            <div className="modal-content">
+              <div className="modal-header">
+                <h5 className="modal-title text-dark" id={labelId}>
+                  {prop.title}
+                </h5>
+                <button
+                  type="button"
+                  className="btn-close"
+                  data-bs-dismiss="modal"
+                  aria-label="Close"
+                ></button>
+              </div>
+              <div className="modal-body">
+                <iframe
+                  ref={iframeRef}
+                  width="100%"
+                  height="98%"
+                  src={iframeSrc || null}
+                  title="YouTube video player"
+                  frameBorder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
+                ></iframe>
               </div>
             </div>
           </div>
-        </div>
-      </div>
+        </div>,
+        document.body
+      )}
     </>
   );
 };
